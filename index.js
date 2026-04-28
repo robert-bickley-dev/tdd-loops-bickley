@@ -138,9 +138,16 @@ export function sumOddsToN(n) {
  * getGrowthTime(5, 78); // 80
  */
 export function getGrowthTime(start, target) {
-  // TODO
+  if (start <= 0) return undefined;
+  if (start === target) return 0;
+  let cells = start;
+  let minutes = 0;
+  while (cells < target) {
+    cells *= 2;
+    minutes += 20;
+  }
+  return minutes;
 }
-
 /**
  * The amount of money in a savings account grows by a certain rate every year.
  *
