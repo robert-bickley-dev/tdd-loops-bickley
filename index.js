@@ -11,7 +11,16 @@
  * echo("test", 1); // "test"
  */
 export function echo(word, n) {
-  // TODO
+  if (n < 0) {
+    return "";
+  }
+  return word.repeat(n);
+
+  let result = "";
+  for (let i = 0; i < n; i++) {
+    result += word;
+  }
+  return result;
 }
 
 /**
