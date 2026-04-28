@@ -58,7 +58,11 @@ export function echoWithSpace(word, n) {
  * sumTo(100); // 5050
  */
 export function sumTo(n) {
-  // TODO
+  let result = 0;
+  for (let i = 0; i <= n; i++) {
+    result = result + i;
+  }
+  return result;
 }
 
 /**
