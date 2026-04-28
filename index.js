@@ -11,9 +11,7 @@
  * echo("test", 1); // "test"
  */
 export function echo(word, n) {
-  if (n < 0) {
-    return "";
-  }
+  if (n < 0) return "";
   return word.repeat(n);
 
   let result = "";
@@ -36,7 +34,13 @@ export function echo(word, n) {
  * echoWithSpace("test", 1); // "test"
  */
 export function echoWithSpace(word, n) {
-  // TODO
+  let result = "";
+  if (n <= 0 || !word) return result;
+  for (let i = 0; i < n - 1; i++) {
+    result += word + " ";
+  }
+  result += word;
+  return result;
 }
 
 /**
