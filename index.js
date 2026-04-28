@@ -78,7 +78,11 @@ export function sumTo(n) {
  * sumFromTo(2, 2); // 2
  */
 export function sumFromTo(a, z) {
-  // TODO
+  let result = 0;
+  for (let i = a; i <= z; i++) {
+    result = result + i;
+  }
+  return result;
 }
 
 /**
