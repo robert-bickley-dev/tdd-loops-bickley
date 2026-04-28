@@ -41,6 +41,9 @@ export function echoWithSpace(word, n) {
   }
   result += word;
   return result;
+
+  if (n <= 0 || !word) return result;
+  return Array(n).fill(word).join(" ");
 }
 
 /**
